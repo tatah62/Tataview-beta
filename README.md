@@ -3,17 +3,22 @@
 [English below ↓](#tataview--english)
 
 모두 안녕! 👋
-**Tataview**는 논문이랑 노트를 **읽으면서 표시하는** 맥 앱이야.
+**Tataview**는 논문이랑 노트를 **읽으면서 표시하는** 맥·윈도우 앱이야.
 md·PDF·워드·엑셀을 열어서 형광펜·밑줄·포스트잇을 붙이고, 인터뷰 전사 같은 표는 엑셀처럼 걸러보고, 옆에 붙어 있는 Claude한테 정리를 맡길 수 있어.
 
 ## ✅ 필요한 것
-- **M칩 맥**(Apple Silicon, macOS 13 이상)
+- **M칩 맥**(Apple Silicon, macOS 13 이상) 또는 **윈도우 11**(64비트, 윈도우 10은 아직 확인 못 했어)
 - **[Claude Code](https://docs.anthropic.com/claude-code)** 설치 + 로그인 (앱 오른쪽 Claude 칸에서 써)
   - 터미널에서 `claude` 쳐서 실행되면 준비 끝!
 
 ## ⬇️ 받기
 ### 🍎 맥: [Tataview 최신 버전 다운로드 (dmg)](https://github.com/tatah62/Tataview-beta/releases/latest/download/Tataview.dmg)
 받은 `Tataview.dmg`를 열고 **Tataview를 Applications로 끌어다 놓으면** 끝이야.
+
+### 🪟 윈도우: [Tataview 최신 버전 다운로드 (exe)](https://github.com/tatah62/Tataview-beta/releases/download/win-latest/Tataview-win-setup.exe)
+받은 `Tataview-win-setup.exe`를 실행하면 설치돼.
+"Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누르면 돼.
+
 처음 켤 때 **한국어 / English**를 고를 수 있어 (나중에 **보기 → 언어**에서 바꿔).
 처음 열 때 경고가 뜨면 [설치 안내](설치_안내.md)를 봐줘.
 
@@ -90,17 +95,22 @@ md·PDF·워드·엑셀을 열어서 형광펜·밑줄·포스트잇을 붙이�
 # Tataview 🐶 (English)
 
 Hi everyone! 👋
-**Tataview** is a Mac app for **reading papers and notes while marking them up**.
+**Tataview** is a Mac and Windows app for **reading papers and notes while marking them up**.
 Open md, PDF, Word and Excel files, add highlights, underlines and sticky notes, filter tables like interview transcripts the way you would in Excel, and hand the tidying up to Claude right next to your document.
 
 ## ✅ What you need
-- **An Apple Silicon (M-chip) Mac** (macOS 13+)
+- **An Apple Silicon (M-chip) Mac** (macOS 13+) or **Windows 11** (64-bit; not yet tested on Windows 10)
 - **[Claude Code](https://docs.anthropic.com/claude-code)** installed and signed in (used in the Claude panel on the right)
   - If typing `claude` in Terminal starts it, you're all set!
 
 ## ⬇️ Download
 ### 🍎 Mac: [Download the latest Tataview (dmg)](https://github.com/tatah62/Tataview-beta/releases/latest/download/Tataview.dmg)
 Open `Tataview.dmg` and **drag Tataview into Applications**. That's it.
+
+### 🪟 Windows: [Download the latest Tataview (exe)](https://github.com/tatah62/Tataview-beta/releases/download/win-latest/Tataview-win-setup.exe)
+Run `Tataview-win-setup.exe` to install it.
+If Windows shows "Windows protected your PC", choose **More info → Run anyway**.
+
 On first launch you pick **English or 한국어** (you can change it later in **View → Language**).
 If macOS warns you the first time, see the [install guide](설치_안내.md#tataview-install-guide-english).
 
