@@ -2,7 +2,7 @@
 
 [English below ↓](#privacy-policy)
 
-Tataview와 Wallimi의 **Google 동기화**에 대한 안내예요. Google 동기화는 Tataview 윈도우판(0.9.5부터)과 맥판(0.9.6부터), Wallimi 윈도우판(0.9.13부터)에서 쓸 수 있고, Wallimi 맥판은 준비 중이에요. 로그인한 사람만 쓰는 선택 기능이에요. 로그인하지 않으면 Google로 보내는 것이 없어요.
+Tataview와 Wallimi의 **Google 동기화**에 대한 안내예요. Google 동기화는 Tataview 윈도우판(0.9.5부터)과 맥판(0.9.6부터), Wallimi 윈도우판과 맥판(둘 다 0.9.13부터)에서 쓸 수 있어요. 로그인한 사람만 쓰는 선택 기능이에요. 로그인하지 않으면 Google로 보내는 것이 없어요.
 
 - **저장되는 곳**: 글, 기록, 젤리는 로그인한 사람 **본인의 Google 드라이브**에만 저장돼요.
 - **볼 수 있는 것**: 앱은 자기가 만든 파일만 볼 수 있어요. 드라이브의 다른 파일은 못 봐요.
@@ -21,7 +21,7 @@ Google에서 받은 정보는 [Google API 서비스 사용자 데이터 정책](
 
 # Privacy Policy
 
-This page covers **Google sync** in Tataview and Wallimi. Google sync is available in Tataview for Windows (0.9.5 and later) and Mac (0.9.6 and later), and Wallimi for Windows (0.9.13 and later); Wallimi for Mac is in preparation. It is optional and only works for people who sign in. If you do not sign in, nothing is sent to Google.
+This page covers **Google sync** in Tataview and Wallimi. Google sync is available in Tataview for Windows (0.9.5 and later) and Mac (0.9.6 and later), and Wallimi for Windows and Mac (0.9.13 and later). It is optional and only works for people who sign in. If you do not sign in, nothing is sent to Google.
 
 - **Where data is stored**: Your documents, records and in-app items are stored only in **your own Google Drive**.
 - **What the apps can see**: Only files the apps created. They cannot see your other Drive files.
